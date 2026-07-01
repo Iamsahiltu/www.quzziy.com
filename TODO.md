@@ -1,0 +1,7 @@
+- [ ] Read relevant files (AdminView, db) to locate upload/category logic
+- [ ] Add custom-category storage APIs in src/services/db.js (quiz-level)
+- [ ] Add Admin UI for adding custom categories + selecting active import category
+- [ ] Update Bulk Import parser to read optional category from file (and fallback to selected/custom category)
+- [ ] Update upload flow to set quiz.category before importing questions
+- [ ] Fix CSV correct-answer header mapping robustness
+- [ ] Verify app builds + manually test: JSON/CSV import with/without category
